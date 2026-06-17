@@ -1,0 +1,146 @@
+$primaryfont: Impact;
+$secundary-font: "Black Ops One", system-ui;
+$montserrat-font: "Montserrat", sans-serif;
+$roboto-font: "Roboto", sans-serif;
+$primary-font-color: #1e1e1e;
+$background-color: #f0f7ff;
+$background-container-color: #fdfdfd;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(/assets/filtroDeArEsportivo-image.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+.container {
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    width: 90%;
+    max-width: 650px;
+    margin: 5rem auto;
+    background-color: $background-container-color;
+    border: 1px solid #ccc;
+    padding: 1.5rem;
+    border-radius: 40px;
+    box-shadow: 10px 10px 15px #343434;
+    max-height: 90vh; 
+    overflow-y: auto;
+}
+
+.container header {
+    text-align: center;
+    padding: 2rem 0rem 4rem;
+    border-bottom: 1px solid #ccc;
+}
+
+.container header h1 {
+    font-family: $secundary-font;
+    font-size: 40px;
+    color: #1e1e1e;
+}
+
+.aditivo-control label {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 0 1rem 0;
+    font-size: 20px;
+    color: #1e1e1e;
+    font-family: $roboto-font;
+}
+
+.aditivo-control {
+    text-align: center;
+}
+
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: $roboto-font;
+    cursor: pointer;
+}
+
+#data-from-car {
+    justify-content: center;
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+    padding: 0rem 0rem 4rem;
+}
+
+.form-control {
+    justify-content: center;
+    text-align: center;
+}
+
+#data-from-car label{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 0 1rem 0;
+    font-size: 20px;
+    color: #1e1e1e;
+    font-family: $roboto-font;
+}
+
+#data-from-car input {
+    text-align: center;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: $roboto-font;
+    cursor: text;
+}
+
+button {
+    justify-content: center;
+    text-align: center;
+    padding: 0.5rem;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 3rem;
+}
+
+.aplication h1{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 0 0;
+    font-family: $primaryfont;
+    font-size: 40px;
+    font-weight: 100;
+    color: $primary-font-color;
+}
+
+.aplication h2{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 0 0;
+    font-family: $primaryfont;
+    font-size: 35px;
+    font-weight: 100;
+    color: #ae8000;
+    padding: 3rem 0 3rem;
+}
